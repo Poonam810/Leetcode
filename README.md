@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/Poonam810/Leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/Poonam810/Leetcode/tree/master/0292-nim-game) |
+| [0507-perfect-number](https://github.com/Poonam810/Leetcode/tree/master/0507-perfect-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Poonam810/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Poonam810/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Poonam810/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
